@@ -6,3 +6,4 @@ for item in a:
 
 for item in b:
     print("printing items in b",item)
+
